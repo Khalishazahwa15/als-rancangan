@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ALS Go – Portal Pelanggan</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="pelanggan.css"/>
+</head>
+<body>
+<section id="screen-dashboard">
+
+  <nav>
+    <div class="nav-logo">
+      <div class="logo-box">ALS</div>
+      <div>
+        <span>ALS GO</span>
+        <small>PORTAL PELANGGAN</small>
+      </div>
+    </div>
+    <div class="nav-right">
+      <div class="nav-user">Halo, <strong>Budi Santoso</strong></div>
+      <a href="index.html" class="logout-btn">Keluar</a>
+    </div>
+  </nav>
+
+  <div class="dash-hero">
+    <div class="dash-hero-inner">
+      <div class="dash-greet">
+        Selamat Datang, <span>Budi Santoso</span>
+        <small>📍 Bandar Lampung &nbsp;·&nbsp; Senin, 27 April 2026</small>
+      </div>
+      <button class="dash-quick-btn">🔍 Cari Tiket Sekarang</button>
+    </div>
+  </div>
+
+  <div class="dash-body">
+
+    <div class="stats-row">
+      <div class="stat-card">
+        <div class="sc-label">Total Perjalanan</div>
+        <div class="sc-val">4</div>
+        <div class="sc-sub">Sejak bergabung</div>
+      </div>
+      <div class="stat-card">
+        <div class="sc-label">Total Pengeluaran</div>
+        <div class="sc-val gold">1,34JT</div>
+        <div class="sc-sub">Rp 1.340.000</div>
+      </div>
+      <div class="stat-card">
+        <div class="sc-label">Tiket Aktif</div>
+        <div class="sc-val blue">1</div>
+        <div class="sc-sub">Berangkat 5 Mei 2026</div>
+      </div>
+      <div class="stat-card">
+        <div class="sc-label">Dibatalkan</div>
+        <div class="sc-val red">1</div>
+        <div class="sc-sub">Tiket tidak jadi</div>
+      </div>
+    </div>
+
+    <div class="dash-grid">
+
+      <div class="section-card">
+        <div class="sc-head">
+          <div class="sc-head-title">📋 Riwayat Transaksi</div>
+          <button class="view-all">Lihat Semua →</button>
+        </div>
+        <div class="trx-list">
+
+          <div class="trx-item">
+            <div class="trx-icon">🎟</div>
+            <div class="trx-info">
+              <div class="trx-code">ALS-7K2P1A</div>
+              <div class="trx-route">Bandar Lampung → Jakarta &nbsp;·&nbsp; Bisnis AC &nbsp;·&nbsp; 2 Kursi</div>
+            </div>
+            <div class="trx-right">
+              <div class="trx-price">Rp 360.000</div>
+              <div class="trx-date">20 Apr 2026 · 22.00</div>
+              <span class="status-badge confirmed">✅ Terkonfirmasi</span>
+            </div>
+          </div>
+
+          <div class="trx-item">
+            <div class="trx-icon">🎟</div>
+            <div class="trx-info">
+              <div class="trx-code">ALS-3M9X5B</div>
+              <div class="trx-route">Jakarta → Medan &nbsp;·&nbsp; VIP Double Decker &nbsp;·&nbsp; 1 Kursi</div>
+            </div>
+            <div class="trx-right">
+              <div class="trx-price">Rp 320.000</div>
+              <div class="trx-date">05 Mei 2026 · 07.00</div>
+              <span class="status-badge pending">⏳ Menunggu</span>
+            </div>
+          </div>
+
+          <div class="trx-item">
+            <div class="trx-icon">🎟</div>
+            <div class="trx-info">
+              <div class="trx-code">ALS-1Q4R8C</div>
+              <div class="trx-route">Bandar Lampung → Bandung &nbsp;·&nbsp; Executive Sleeper &nbsp;·&nbsp; 2 Kursi</div>
+            </div>
+            <div class="trx-right">
+              <div class="trx-price">Rp 480.000</div>
+              <div class="trx-date">10 Mar 2026 · 09.30</div>
+              <span class="status-badge cancelled">❌ Dibatalkan</span>
+            </div>
+          </div>
+
+          <div class="trx-item">
+            <div class="trx-icon">🎟</div>
+            <div class="trx-info">
+              <div class="trx-code">ALS-9W6T2D</div>
+              <div class="trx-route">Palembang → Jakarta &nbsp;·&nbsp; Bisnis AC &nbsp;·&nbsp; 1 Kursi</div>
+            </div>
+            <div class="trx-right">
+              <div class="trx-price">Rp 180.000</div>
+              <div class="trx-date">01 Feb 2026 · 14.00</div>
+              <span class="status-badge confirmed">✅ Terkonfirmasi</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="side-stack">
+
+        <div class="profile-card">
+          <div class="profile-avatar">BS</div>
+          <div class="profile-name">BUDI SANTOSO</div>
+          <div class="profile-nik">NIK: 1874 0102 0304 0001</div>
+          <div class="profile-row">
+            <div class="pr-item">
+              <div class="pr-label">Bergabung</div>
+              <div class="pr-val">Jan 2025</div>
+            </div>
+            <div class="pr-item">
+              <div class="pr-label">Status</div>
+              <div class="pr-val">Member</div>
+            </div>
+            <div class="pr-item">
+              <div class="pr-label">Metode Bayar</div>
+              <div class="pr-val">QRIS</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="upcoming-card">
+          <div class="uc-head">
+            <div class="uc-head-label">🚌 Tiket Mendatang</div>
+            <div class="uc-head-title">ALS-3M9X5B</div>
+          </div>
+          <div class="uc-body">
+            <div class="uc-route">
+              <div class="uc-city">Jakarta</div>
+              <div class="uc-arrow">──→</div>
+              <div class="uc-city">Medan</div>
+            </div>
+            <div class="uc-meta">
+              <div class="uc-meta-item">
+                <div class="um-label">Tanggal</div>
+                <div class="um-val">5 Mei 2026</div>
+              </div>
+              <div class="uc-meta-item">
+                <div class="um-label">Berangkat</div>
+                <div class="um-val">07.00 WIB</div>
+              </div>
+              <div class="uc-meta-item">
+                <div class="um-label">Kelas</div>
+                <div class="um-val">VIP Double Decker</div>
+              </div>
+              <div class="uc-meta-item">
+                <div class="um-label">Status</div>
+                <div class="um-val pending">⏳ Menunggu</div>
+              </div>
+            </div>
+            <div class="uc-seats">
+              <span class="seat-tag">Kursi 3</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="quick-links">
+          <div class="ql-item">
+            <div class="ql-icon">🔍</div>
+            <div class="ql-label">Cari & Pesan Tiket</div>
+            <div class="ql-arrow">›</div>
+          </div>
+          <div class="ql-item">
+            <div class="ql-icon">📋</div>
+            <div class="ql-label">Riwayat Transaksi</div>
+            <div class="ql-arrow">›</div>
+          </div>
+          <div class="ql-item">
+            <div class="ql-icon">👤</div>
+            <div class="ql-label">Edit Profil</div>
+            <div class="ql-arrow">›</div>
+          </div>
+          <div class="ql-item">
+            <div class="ql-icon">💬</div>
+            <div class="ql-label">Bantuan & FAQ</div>
+            <div class="ql-arrow">›</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+</section>
+
+</body>
+</html>
